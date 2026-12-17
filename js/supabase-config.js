@@ -7,6 +7,6 @@
    precios se guardan solo en el navegador donde estás probando.
    ============================================================ */
 window.NATIVA_SUPABASE = {
-  url: "",
-  anonKey: "",
+  url: "https://lhkkvtmvbiebssnmvcjh.supabase.co",
+  anonKey: "sb_publishable_e1owMsyYhQnj8QBvmgOznA_71dJ5ptb",
 };
