@@ -12,7 +12,7 @@ window.NATIVA = {
     // Ejemplo Argentina: 54 9 11 1234-5678 -> "5491112345678"
     whatsapp: "5491133217779",
     instagram: "nativabotanico",
-    email: "hola@nativabotanico.com",
+    email: "nativabotanico@gmail.com",
     direccion: "Tu dirección, Ciudad",
     horario: "Lun a Sáb · 9 a 19 h",
     respuesta: "Te respondemos en menos de 2 horas hábiles",
