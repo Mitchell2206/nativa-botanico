@@ -13,7 +13,9 @@ window.NATIVA = {
     whatsapp: "5491133217779",
     instagram: "nativabotanico",
     email: "nativabotanico@gmail.com",
-    direccion: "Tu dirección, Ciudad",
+    direccion: "Juramento 4979, Villa Urquiza (CABA)",
+    // Punto de retiro de pedidos (no es local de venta)
+    retiro: "Retiro en Nordic Coffee · Juramento 4979, Villa Urquiza",
     horario: "Lun a Sáb · 9 a 19 h",
     respuesta: "Te respondemos en menos de 2 horas hábiles",
     moneda: "ARS",

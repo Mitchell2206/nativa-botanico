@@ -315,7 +315,7 @@
         <p class="muted">Armamos cada ramo el mismo día de la entrega.</p>
         <div class="segmentado" style="margin-bottom:1.4rem">
           ${opcion("tipo", "envio", envio, `<span class="icono">🚲</span><strong>Envío a domicilio</strong>`)}
-          ${opcion("tipo", "retiro", !envio, `<span class="icono">🏡</span><strong>Retiro en el local</strong><small>${escapar(N.negocio.direccion)}</small>`)}
+          ${opcion("tipo", "retiro", !envio, `<span class="icono">🏡</span><strong>Retiro</strong><small>${escapar(N.negocio.retiro || N.negocio.direccion)}</small>`)}
         </div>
         <div class="campos">
           ${campo({ ruta: "entrega.fecha", label: "Fecha", tipo: "date", attrs: `min="${hoyISO()}"` })}
@@ -439,7 +439,7 @@
     if (!E.sinTarjeta && E.anonimo) extras.push(["Firma", "Anónimo"]);
 
     const entrega = [];
-    entrega.push(["Modalidad", E.entrega.tipo === "envio" ? "Envío a domicilio" : "Retiro en el local"]);
+    entrega.push(["Modalidad", E.entrega.tipo === "envio" ? "Envío a domicilio" : (N.negocio.retiro || "Retiro")]);
     if (E.entrega.fecha) entrega.push(["Fecha", fechaLinda(E.entrega.fecha)]);
     if (E.entrega.franja) entrega.push(["Horario", E.entrega.franja]);
     if (E.entrega.tipo === "envio") {
@@ -503,7 +503,7 @@
         const x = N.extras.find((e) => e.id === id);
         if (x) filas.push([x.nombre, vp ? precio(x.precio) : "✓"]);
       });
-      if (E.entrega.tipo === "retiro") filas.push(["Retiro en local", "✓"]);
+      if (E.entrega.tipo === "retiro") filas.push(["Retiro en Nordic Coffee", "✓"]);
       else if (zonaSel()) filas.push(["Envío", vp && !c.envioACotizar ? precio(c.envio) : zonaSel().nombre.split(" · ")[0]]);
     }
 
