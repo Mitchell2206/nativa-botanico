@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedí tu presupuesto · Nativa Botánico</title>
+  <meta name="description" content="Armá tu pedido de flores paso a paso y recibí tu presupuesto por WhatsApp.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="wizard-pagina-body">
+  <header class="header">
+    <div class="contenedor">
+      <a href="index.html" class="logo" aria-label="Nativa Botánico, inicio">
+        <img src="img/logo-nativa.png" alt="Nativa Botánico" class="logo-img">
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html#ramos">Ramos</a>
+        <a href="index.html#eventos">Eventos</a>
+        <a href="#" data-wa>¿Dudas? WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wizard-pagina">
+    <div class="contenedor">
+      <div class="wizard-encabezado" id="wizard-encabezado">
+        <span class="eyebrow">Presupuesto sin compromiso</span>
+        <h1>Armá tu pedido</h1>
+        <p class="muted">Completá los pasos y te enviamos el presupuesto final por WhatsApp. <span data-negocio="respuesta"></span>.</p>
+      </div>
+
+      <div class="wizard-layout">
+        <section aria-live="polite">
+          <ol class="progreso" id="progreso"></ol>
+          <div id="paso"></div>
+        </section>
+
+        <aside class="resumen" id="resumen" aria-label="Resumen del pedido"></aside>
+      </div>
+    </div>
+  </main>
+
+  <div class="barra-movil" id="barra-movil">
+    <div><small id="movil-label">Tu pedido</small><strong id="movil-total">—</strong></div>
+    <button class="btn btn-borde btn-chico" id="movil-ver">Ver resumen</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/flores.js"></script>
+  <script src="js/presupuesto.js"></script>
+</body>
+</html>
