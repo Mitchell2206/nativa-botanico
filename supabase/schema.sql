@@ -46,6 +46,15 @@ as $$
   select exists (select 1 from public.admins where lower(email) = lower(auth.jwt() ->> 'email'));
 $$;
 
+-- ---------- Permisos de la API (las políticas de abajo filtran qué filas) ----------
+grant usage on schema public to anon, authenticated;
+grant insert on public.pedidos to anon, authenticated;
+grant select, update, delete on public.pedidos to authenticated;
+grant select on public.ajustes to anon, authenticated;
+grant insert, update on public.ajustes to authenticated;
+revoke all on public.admins from anon, authenticated;
+grant execute on function public.es_admin() to anon, authenticated;
+
 -- ---------- Seguridad (Row Level Security) ----------
 alter table public.pedidos enable row level security;
 alter table public.ajustes enable row level security;
